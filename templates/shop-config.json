@@ -1,0 +1,21 @@
+{
+  "shopName": "SoCal Detail, LLC",
+  "brand": "Ceramic Pro Knoxville",
+  "street": "9758 Parkside Drive",
+  "city": "Knoxville",
+  "state": "TN",
+  "zip": "37922",
+  "county": "Knox County",
+  "phone": "865-385-5760",
+  "website": "https://www.socaldetailofknoxvilletn.com/",
+  "stateRate": 0.07,
+  "localRate": 0.0225,
+  "singleRate": 0.0275,
+  "localCap": 1600,
+  "singleUpper": 3200,
+  "reviewed": "2026-12-04",
+  "rateSource": "https://www.knoxvilletn.gov/477/Property-Taxes",
+  "addressSource": "https://www.socaldetailofknoxvilletn.com/contact-us/",
+  "classificationSource": "https://www.tn.gov/revenue/taxes/sales-and-use-tax/single-article-special-tax-rates.html",
+  "addressLookup": "https://tnmap.tn.gov/sst/"
+}
