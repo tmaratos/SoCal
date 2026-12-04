@@ -1,6 +1,6 @@
 # Local-first operations and dual calendars
 
-The public GitHub demo has fictional prices, templates, a browser-local schedule, and mock Google and Outlook calendars. Do not enter actual customer data. No provider account is connected. The workbook remains the intended local record store; its existing CLI connector and native Windows path picker are available, but automatic application-to-workbook writes are not yet connected.
+The public GitHub demo has fictional prices, templates, a browser-local schedule, and mock Google and Outlook calendars. Do not enter actual customer data. No provider account is connected. The workbook remains the intended local record store; its existing CLI connector and native Windows path picker are available, but the dedicated local demo launcher now includes automatic snapshot writes to a selected fictional workbook. Production integration and acceptance tests remain pending.
 
 Production: serve UI and authenticated PHP API locally on the selected shop PC; no internet required for local records, quotes, appointments, documents or printing. Store absolute appointment dates and America/New_York times; convert to UTC for provider APIs, handle DST and recurring/all-day events. Persist seasonal rules, price snapshots, message templates, calendar mappings and sync outbox in local storage. User-selectable annual ranges (including year wrap) and fixed-date promotions; prevent conflicting rules, retain agreed historical quote prices, calculate tax separately. Staff control real prices. Never automatically reprice issued invoices.
 

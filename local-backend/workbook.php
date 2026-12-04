@@ -116,6 +116,7 @@ function upsert($book,string $name,array $fields,array $data): string {
     if($r>201)$s->setAutoFilter('A1:'.Coordinate::stringFromColumnIndex(count($fields)).$s->getHighestDataRow());
     return $id;
 }
+if (defined('SOCAL_WORKBOOK_LIBRARY')) return;
 try{
     socalPreflight();
     require __DIR__.'/vendor/autoload.php';
