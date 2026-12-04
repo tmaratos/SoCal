@@ -45,3 +45,6 @@ Download `templates/SoCal_Master_Workbook.xlsx`, the blank 21-sheet operational 
 
 ## Local setup and printable documents
 The downloadable blank master workbook is in `templates/SoCal_Master_Workbook.xlsx`. It includes 21 worksheets, shop location, automatic state/local sales tax and invoice/estimate line formulas. Download the repo ZIP and use `local-backend/Setup-SoCalStorage.ps1` to choose the workbook, documents and backup folders. `local-backend/workbook.php` is the CLI-only local record connector. See LOCAL-BACKEND.md for the current release boundary. The public static demo never accesses real shop files. The demo includes printable customer information, work orders, estimates, invoices and document summaries; all show the shop address and are clearly marked demo. No real data or credentials belong in GitHub.
+
+## Seasonal pricing and calendar (v0.6)
+Pricing & seasons includes sample recurring annual ranges, fixed-date promotions, date preview and manual overrides. Estimates and new work orders use pricing dates; existing invoices retain saved amounts. Settings has 16 editable message templates plus custom messages. Schedule has mock Google and Outlook synchronization; no real account is connected. See LOCAL-FIRST.md. Workbook template includes new configuration and sync tabs; local frontend automatic workbook writes remain a production task.

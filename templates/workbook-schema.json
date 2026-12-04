@@ -52,7 +52,11 @@
     "appointmentDate",
     "bay",
     "notes",
-    "updatedAt"
+    "updatedAt",
+    "pricingDate",
+    "pricingRuleId",
+    "pricingLabel",
+    "priceMode"
   ],
   "Leads": [
     "id",
@@ -67,7 +71,11 @@
     "notes",
     "subtotal",
     "salesTax",
-    "total"
+    "total",
+    "pricingDate",
+    "pricingRuleId",
+    "pricingLabel",
+    "priceMode"
   ],
   "Invoices": [
     "id",
@@ -86,7 +94,11 @@
     "total",
     "paid",
     "balance",
-    "review"
+    "review",
+    "pricingDate",
+    "pricingRuleId",
+    "pricingLabel",
+    "priceMode"
   ],
   "Estimate Lines": [
     "id",
@@ -240,7 +252,10 @@
     "changeKey",
     "lastSync",
     "status",
-    "notes"
+    "notes",
+    "providerVersion",
+    "baseSnapshot",
+    "syncStatus"
   ],
   "Audit Log": [
     "id",
@@ -254,5 +269,32 @@
   "Sync State": [
     "key",
     "value"
+  ],
+  "Seasonal Rates": [
+    "id",
+    "service",
+    "label",
+    "mode",
+    "start",
+    "end",
+    "price",
+    "active"
+  ],
+  "Message Templates": [
+    "id",
+    "label",
+    "subject",
+    "body",
+    "active"
+  ],
+  "Sync Outbox": [
+    "id",
+    "localRecordId",
+    "provider",
+    "operation",
+    "createdAt",
+    "status",
+    "attempts",
+    "lastError"
   ]
 }
