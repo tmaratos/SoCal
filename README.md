@@ -1,1 +1,18 @@
-# SoCal
+# SoCal - CP Management
+
+A static, responsive demonstration for SoCal Detail in Knoxville. Built with plain HTML, CSS and JavaScript; no build step or dependencies.
+
+## Run locally
+Open index.html (or serve the folder with python -m http.server 8000). A local HTTP server is recommended for the isolated verse frame. All 60 initial clients are fictional. Emails use example.com, phone numbers use the reserved 555-0100–0199 range, and VINs are explicitly placeholders. Browser edits are stored locally and can be reset under Settings. No real clients, payments, signatures, messages, or file access.
+
+## Publish
+GitHub Settings → Pages → Source: Deploy from a branch → main → / (root) → Save. Expected project URL: https://tmaratos.github.io/SoCal/ . No custom domain or DNS changes for this demo.
+
+## Features
+Overview, daily Scripture, client and vehicle directory, lead estimates, calendar, workflow, outbound SMS/email/both simulation, invoice preview, document preview, CSV/JSON export and reset. Exactly 60 initial clients. CSV opens in Excel; no live workbook writes or backend. Documents are printable demo previews, not genuine warranties or signatures.
+
+## Scripture
+Bible Gateway's documented Verse of the Day JSONP service is requested with version=LSB in a sandboxed iframe, without access to application storage. If the request fails or the translation cannot be verified, the dashboard displays a clearly labeled Scripture for reflection (Psalm 119:65 LSB) rather than claiming a live verse. The LSB availability and live feed response still require end-to-end browser verification. Required Bible Gateway and LSB copyright notices appear in the footer, not inside the verse card. See https://www.biblegateway.com/usage/ and https://lsbible.org/permission-to-quote-the-lsb/. For production, obtain any additional permissions needed and prefer a server-side vetted feed.
+
+## Production scope (not implemented)
+SoCal-owned local computer backend; transactional local database and Excel workbook synchronization; document directory; authorized email provider and Twilio one-way SMS with consent/opt-out; authentication, permissions, backups, audit logs, actual payments and verified third-party integrations. Do not use this public demo for real client records.

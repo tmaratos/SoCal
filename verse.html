@@ -1,0 +1,7 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="referrer" content="no-referrer"><title>Daily Scripture service</title></head><body><script>
+"use strict";
+// Official Bible Gateway JSONP endpoint, isolated from application storage by iframe sandbox.
+// Reject unexpected or unverifiable translation instead of silently displaying another version.
+function plain(value){const doc=new DOMParser().parseFromString(String(value||""),"text/html");return (doc.body.textContent||"").trim().replace(/\s+/g," ")}
+function receiveVerse(payload){const v=payload&&payload.votd?payload.votd:payload;if(!v||typeof v!=="object")return;const ver=String(v.version||v.version_abbreviation||v.translation||"").trim();let linkVersion="";try{linkVersion=new URL(v.permalink||v.link||"https://www.biblegateway.com/").searchParams.get("version")||""}catch{}if(!["LSB","Legacy Standard Bible"].includes(ver)&&linkVersion!=="LSB")return;if(ver&&ver!=="LSB"&&ver!=="Legacy Standard Bible")return;const ref=plain(v.display_ref||v.reference||v.ref),text=plain(v.content||v.text);if(ref&&text)parent.postMessage({type:"socal-verse",version:"LSB",ref,text},"*")}
+</script><script src="https://www.biblegateway.com/votd/get/?format=json&amp;version=LSB&amp;callback=receiveVerse"></script></body></html>
