@@ -1,0 +1,4 @@
+vendor/
+*.xlsx
+*.db
+.env

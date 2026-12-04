@@ -1,0 +1,13 @@
+{
+  "name": "socal/cp-management-local-demo",
+  "description": "CLI-only synthetic workbook proof for SoCal",
+  "type": "project",
+  "require": {
+    "php": "~8.5.13 || ~8.6.0",
+    "phpoffice/phpspreadsheet": "5.12.0"
+  },
+  "config": {
+    "allow-plugins": false,
+    "sort-packages": true
+  }
+}
