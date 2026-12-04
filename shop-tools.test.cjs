@@ -1,0 +1,11 @@
+"use strict";
+const assert=require("node:assert/strict"),S=require("./shop-tools.js");
+const t=S.calculate({unitPrice:1000});assert.equal(t.stateTax,70);assert.equal(t.localTax,22.5);assert.equal(t.salesTax,92.5);assert.equal(t.total,1092.5);
+assert.equal(S.calculate({unitPrice:1000,discountPerUnit:100,paid:200}).balance,783.25);
+assert.equal(S.calculate({unitPrice:4000,taxClass:"Single Article"}).salesTax,360);
+assert.equal(S.calculate({qty:2,unitPrice:4000,taxClass:"Single Article"}).salesTax,720);
+assert.equal(S.calculate({unitPrice:4000,taxClass:"Service"}).salesTax,370);
+assert.equal(S.calculate({unitPrice:50,taxClass:"Exempt",exemptionRef:"DEMO"}).salesTax,0);
+assert.throws(()=>S.calculate({unitPrice:50,taxClass:"Exempt"}));assert.throws(()=>S.calculate({unitPrice:10,discountPerUnit:11}));assert.throws(()=>S.calculate({qty:1.5,unitPrice:10}));
+const db={customers:[{id:"c",name:"Demo <script>",email:"client@example.com"}],vehicles:[{id:"v",customer:"c",vehicle:"2025 Porsche",plate:"DEMO001",tintPercent:20}],jobs:[{id:"j",customer:"c",vehicle:"v",service:"Tint",amount:1000}],invoices:[{id:"i",customer:"c",job:"j",service:"Tint",amount:1000,status:"Open"}],leads:[],documents:[]};S.prepareDemo(db);assert.equal(S.totals(db.invoices[0]).total,1092.5);const p=S.document("invoice","i",db);assert.ok(p.includes("DEMO001")&&p.includes("1,092.50")&&p.includes("Demo &lt;script&gt;")&&!p.includes("Demo <script>"));assert.ok(S.document("customer","c",db).includes("2025 Porsche"));db.taxSettings.localRate=.025;S.prepareDemo(db);assert.equal(S.totals(db.invoices[0]).total,1092.5);
+console.log("Shop tax and data-bound document tests passed.");
