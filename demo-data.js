@@ -8,7 +8,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2023-01-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": false
+      "smsConsent": false,
+      "city": "Knoxville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C002",
@@ -18,7 +20,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-02-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "PPF, tint"
     },
     {
       "id": "C003",
@@ -28,7 +32,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-03-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "Returning customer"
     },
     {
       "id": "C004",
@@ -38,7 +44,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2026-04-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C005",
@@ -48,7 +56,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-05-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "PPF, tint"
     },
     {
       "id": "C006",
@@ -58,7 +68,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-06-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "Returning customer"
     },
     {
       "id": "C007",
@@ -68,7 +80,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2025-07-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C008",
@@ -78,7 +92,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2026-08-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "PPF, tint"
     },
     {
       "id": "C009",
@@ -88,7 +104,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-09-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "Returning customer"
     },
     {
       "id": "C010",
@@ -98,7 +116,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2024-10-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": false
+      "smsConsent": false,
+      "city": "Lenoir City",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C011",
@@ -108,7 +128,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-11-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C012",
@@ -118,7 +140,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-12-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "Returning customer"
     },
     {
       "id": "C013",
@@ -128,7 +152,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2023-01-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C014",
@@ -138,7 +164,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-02-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C015",
@@ -148,7 +176,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2025-03-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "Returning customer"
     },
     {
       "id": "C016",
@@ -158,7 +188,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2026-04-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C017",
@@ -168,7 +200,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-05-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "PPF, tint"
     },
     {
       "id": "C018",
@@ -178,7 +212,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-06-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "Returning customer"
     },
     {
       "id": "C019",
@@ -188,7 +224,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2025-07-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": false
+      "smsConsent": false,
+      "city": "Maryville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C020",
@@ -198,7 +236,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-08-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "PPF, tint"
     },
     {
       "id": "C021",
@@ -208,7 +248,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-09-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "Returning customer"
     },
     {
       "id": "C022",
@@ -218,7 +260,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2024-10-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C023",
@@ -228,7 +272,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-11-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "PPF, tint"
     },
     {
       "id": "C024",
@@ -238,7 +284,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-12-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "Returning customer"
     },
     {
       "id": "C025",
@@ -248,7 +296,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2023-01-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C026",
@@ -258,7 +308,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-02-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C027",
@@ -268,7 +320,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-03-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "Returning customer"
     },
     {
       "id": "C028",
@@ -278,7 +332,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2026-04-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": false
+      "smsConsent": false,
+      "city": "Oak Ridge",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C029",
@@ -288,7 +344,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2023-05-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C030",
@@ -298,7 +356,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-06-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "Returning customer"
     },
     {
       "id": "C031",
@@ -308,7 +368,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2025-07-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C032",
@@ -318,7 +380,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-08-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "PPF, tint"
     },
     {
       "id": "C033",
@@ -328,7 +392,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-09-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "Returning customer"
     },
     {
       "id": "C034",
@@ -338,7 +404,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2024-10-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C035",
@@ -348,7 +416,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-11-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "PPF, tint"
     },
     {
       "id": "C036",
@@ -358,7 +428,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2026-12-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "Returning customer"
     },
     {
       "id": "C037",
@@ -368,7 +440,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2023-01-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": false
+      "smsConsent": false,
+      "city": "Farragut",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C038",
@@ -378,7 +452,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-02-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "PPF, tint"
     },
     {
       "id": "C039",
@@ -388,7 +464,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-03-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "Returning customer"
     },
     {
       "id": "C040",
@@ -398,7 +476,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2026-04-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C041",
@@ -408,7 +488,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-05-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C042",
@@ -418,7 +500,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-06-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "Returning customer"
     },
     {
       "id": "C043",
@@ -428,7 +512,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2025-07-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C044",
@@ -438,7 +524,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-08-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C045",
@@ -448,7 +536,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-09-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "Returning customer"
     },
     {
       "id": "C046",
@@ -458,7 +548,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2024-10-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": false
+      "smsConsent": false,
+      "city": "Knoxville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C047",
@@ -468,7 +560,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-11-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "PPF, tint"
     },
     {
       "id": "C048",
@@ -478,7 +572,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-12-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "Returning customer"
     },
     {
       "id": "C049",
@@ -488,7 +584,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2023-01-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C050",
@@ -498,7 +596,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2024-02-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "PPF, tint"
     },
     {
       "id": "C051",
@@ -508,7 +608,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-03-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "Returning customer"
     },
     {
       "id": "C052",
@@ -518,7 +620,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2026-04-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C053",
@@ -528,7 +632,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2023-05-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "PPF, tint"
     },
     {
       "id": "C054",
@@ -538,7 +644,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2024-06-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "Returning customer"
     },
     {
       "id": "C055",
@@ -548,7 +656,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2025-07-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": false
+      "smsConsent": false,
+      "city": "Lenoir City",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C056",
@@ -558,7 +668,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-08-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Knoxville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C057",
@@ -568,7 +680,9 @@ window.SOCAL_SEED = {
       "type": "Fleet",
       "since": "2023-09-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Farragut",
+      "tags": "Returning customer"
     },
     {
       "id": "C058",
@@ -578,7 +692,9 @@ window.SOCAL_SEED = {
       "type": "New",
       "since": "2024-10-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Oak Ridge",
+      "tags": "Ceramic coating, maintenance"
     },
     {
       "id": "C059",
@@ -588,7 +704,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2025-11-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Maryville",
+      "tags": "PPF, tint"
     },
     {
       "id": "C060",
@@ -598,7 +716,9 @@ window.SOCAL_SEED = {
       "type": "Returning",
       "since": "2026-12-15",
       "notes": "Fictional demonstration record.",
-      "smsConsent": true
+      "smsConsent": true,
+      "city": "Lenoir City",
+      "tags": "Returning customer"
     }
   ],
   "vehicles": [
@@ -607,420 +727,960 @@ window.SOCAL_SEED = {
       "customer": "C001",
       "vehicle": "2020 Porsche 911 Carrera",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0001"
+      "vin": "DEMO-VIN-0001",
+      "plate": "DEMO001",
+      "plateState": "TN",
+      "tintPercent": 5,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Porsche",
+      "model": "911 Carrera",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V002",
       "customer": "C002",
       "vehicle": "2021 BMW M3 Competition",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0002"
+      "vin": "DEMO-VIN-0002",
+      "plate": "DEMO002",
+      "plateState": "TN",
+      "tintPercent": 15,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "BMW",
+      "model": "M3 Competition",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V003",
       "customer": "C003",
       "vehicle": "2022 Chevrolet Corvette Stingray",
       "color": "Silver",
-      "vin": "DEMO-VIN-0003"
+      "vin": "DEMO-VIN-0003",
+      "plate": "DEMO003",
+      "plateState": "TN",
+      "tintPercent": 20,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Chevrolet",
+      "model": "Corvette Stingray",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V004",
       "customer": "C004",
       "vehicle": "2023 Tesla Model Y",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0004"
+      "vin": "DEMO-VIN-0004",
+      "plate": "DEMO004",
+      "plateState": "KY",
+      "tintPercent": 25,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Tesla",
+      "model": "Model Y",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V005",
       "customer": "C005",
       "vehicle": "2024 Ford F-150 Raptor",
       "color": "Blue",
-      "vin": "DEMO-VIN-0005"
+      "vin": "DEMO-VIN-0005",
+      "plate": "DEMO005",
+      "plateState": "GA",
+      "tintPercent": 35,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Ford",
+      "model": "F-150 Raptor",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V006",
       "customer": "C006",
       "vehicle": "2025 Mercedes-Benz GLE 450",
       "color": "Red",
-      "vin": "DEMO-VIN-0006"
+      "vin": "DEMO-VIN-0006",
+      "plate": "DEMO006",
+      "plateState": "TN",
+      "tintPercent": 50,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Mercedes-Benz",
+      "model": "GLE 450",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V007",
       "customer": "C007",
       "vehicle": "2026 Toyota Land Cruiser",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0007"
+      "vin": "DEMO-VIN-0007",
+      "plate": "DEMO007",
+      "plateState": "TN",
+      "tintPercent": 70,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V008",
       "customer": "C008",
       "vehicle": "2020 Audi RS 5",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0008"
+      "vin": "DEMO-VIN-0008",
+      "plate": "DEMO008",
+      "plateState": "TN",
+      "tintPercent": 5,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Audi",
+      "model": "RS 5",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V009",
       "customer": "C009",
       "vehicle": "2021 Lexus RX 350",
       "color": "Silver",
-      "vin": "DEMO-VIN-0009"
+      "vin": "DEMO-VIN-0009",
+      "plate": "DEMO009",
+      "plateState": "KY",
+      "tintPercent": 15,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Lexus",
+      "model": "RX 350",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V010",
       "customer": "C010",
       "vehicle": "2022 Rivian R1S",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0010"
+      "vin": "DEMO-VIN-0010",
+      "plate": "DEMO010",
+      "plateState": "GA",
+      "tintPercent": 20,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Rivian",
+      "model": "R1S",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V011",
       "customer": "C011",
       "vehicle": "2023 Cadillac Escalade",
       "color": "Blue",
-      "vin": "DEMO-VIN-0011"
+      "vin": "DEMO-VIN-0011",
+      "plate": "DEMO011",
+      "plateState": "TN",
+      "tintPercent": 25,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V012",
       "customer": "C012",
       "vehicle": "2024 GMC Sierra 1500",
       "color": "Red",
-      "vin": "DEMO-VIN-0012"
+      "vin": "DEMO-VIN-0012",
+      "plate": "DEMO012",
+      "plateState": "TN",
+      "tintPercent": 35,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V013",
       "customer": "C013",
       "vehicle": "2025 Subaru Outback",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0013"
+      "vin": "DEMO-VIN-0013",
+      "plate": "DEMO013",
+      "plateState": "TN",
+      "tintPercent": 50,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V014",
       "customer": "C014",
       "vehicle": "2026 Hyundai IONIQ 5",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0014"
+      "vin": "DEMO-VIN-0014",
+      "plate": "DEMO014",
+      "plateState": "KY",
+      "tintPercent": 70,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V015",
       "customer": "C015",
       "vehicle": "2020 Honda Civic Type R",
       "color": "Silver",
-      "vin": "DEMO-VIN-0015"
+      "vin": "DEMO-VIN-0015",
+      "plate": "DEMO015",
+      "plateState": "GA",
+      "tintPercent": 5,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Honda",
+      "model": "Civic Type R",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V016",
       "customer": "C016",
       "vehicle": "2021 Toyota GR Supra",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0016"
+      "vin": "DEMO-VIN-0016",
+      "plate": "DEMO016",
+      "plateState": "TN",
+      "tintPercent": 15,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Toyota",
+      "model": "GR Supra",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V017",
       "customer": "C017",
       "vehicle": "2022 BMW X5",
       "color": "Blue",
-      "vin": "DEMO-VIN-0017"
+      "vin": "DEMO-VIN-0017",
+      "plate": "DEMO017",
+      "plateState": "TN",
+      "tintPercent": 20,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "BMW",
+      "model": "X5",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V018",
       "customer": "C018",
       "vehicle": "2023 Ford Mustang GT",
       "color": "Red",
-      "vin": "DEMO-VIN-0018"
+      "vin": "DEMO-VIN-0018",
+      "plate": "DEMO018",
+      "plateState": "TN",
+      "tintPercent": 25,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Ford",
+      "model": "Mustang GT",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V019",
       "customer": "C019",
       "vehicle": "2024 Jeep Wrangler",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0019"
+      "vin": "DEMO-VIN-0019",
+      "plate": "DEMO019",
+      "plateState": "KY",
+      "tintPercent": 35,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Jeep",
+      "model": "Wrangler",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V020",
       "customer": "C020",
       "vehicle": "2025 Lucid Air",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0020"
+      "vin": "DEMO-VIN-0020",
+      "plate": "DEMO020",
+      "plateState": "GA",
+      "tintPercent": 50,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Lucid",
+      "model": "Air",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V021",
       "customer": "C021",
       "vehicle": "2026 Porsche 911 Carrera",
       "color": "Silver",
-      "vin": "DEMO-VIN-0021"
+      "vin": "DEMO-VIN-0021",
+      "plate": "DEMO021",
+      "plateState": "TN",
+      "tintPercent": 70,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Porsche",
+      "model": "911 Carrera",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V022",
       "customer": "C022",
       "vehicle": "2020 BMW M3 Competition",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0022"
+      "vin": "DEMO-VIN-0022",
+      "plate": "DEMO022",
+      "plateState": "TN",
+      "tintPercent": 5,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "BMW",
+      "model": "M3 Competition",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V023",
       "customer": "C023",
       "vehicle": "2021 Chevrolet Corvette Stingray",
       "color": "Blue",
-      "vin": "DEMO-VIN-0023"
+      "vin": "DEMO-VIN-0023",
+      "plate": "DEMO023",
+      "plateState": "TN",
+      "tintPercent": 15,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Chevrolet",
+      "model": "Corvette Stingray",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V024",
       "customer": "C024",
       "vehicle": "2022 Tesla Model Y",
       "color": "Red",
-      "vin": "DEMO-VIN-0024"
+      "vin": "DEMO-VIN-0024",
+      "plate": "DEMO024",
+      "plateState": "KY",
+      "tintPercent": 20,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Tesla",
+      "model": "Model Y",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V025",
       "customer": "C025",
       "vehicle": "2023 Ford F-150 Raptor",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0025"
+      "vin": "DEMO-VIN-0025",
+      "plate": "DEMO025",
+      "plateState": "GA",
+      "tintPercent": 25,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Ford",
+      "model": "F-150 Raptor",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V026",
       "customer": "C026",
       "vehicle": "2024 Mercedes-Benz GLE 450",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0026"
+      "vin": "DEMO-VIN-0026",
+      "plate": "DEMO026",
+      "plateState": "TN",
+      "tintPercent": 35,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Mercedes-Benz",
+      "model": "GLE 450",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V027",
       "customer": "C027",
       "vehicle": "2025 Toyota Land Cruiser",
       "color": "Silver",
-      "vin": "DEMO-VIN-0027"
+      "vin": "DEMO-VIN-0027",
+      "plate": "DEMO027",
+      "plateState": "TN",
+      "tintPercent": 50,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V028",
       "customer": "C028",
       "vehicle": "2026 Audi RS 5",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0028"
+      "vin": "DEMO-VIN-0028",
+      "plate": "DEMO028",
+      "plateState": "TN",
+      "tintPercent": 70,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Audi",
+      "model": "RS 5",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V029",
       "customer": "C029",
       "vehicle": "2020 Lexus RX 350",
       "color": "Blue",
-      "vin": "DEMO-VIN-0029"
+      "vin": "DEMO-VIN-0029",
+      "plate": "DEMO029",
+      "plateState": "KY",
+      "tintPercent": 5,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Lexus",
+      "model": "RX 350",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V030",
       "customer": "C030",
       "vehicle": "2021 Rivian R1S",
       "color": "Red",
-      "vin": "DEMO-VIN-0030"
+      "vin": "DEMO-VIN-0030",
+      "plate": "DEMO030",
+      "plateState": "GA",
+      "tintPercent": 15,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Rivian",
+      "model": "R1S",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V031",
       "customer": "C031",
       "vehicle": "2022 Cadillac Escalade",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0031"
+      "vin": "DEMO-VIN-0031",
+      "plate": "DEMO031",
+      "plateState": "TN",
+      "tintPercent": 20,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V032",
       "customer": "C032",
       "vehicle": "2023 GMC Sierra 1500",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0032"
+      "vin": "DEMO-VIN-0032",
+      "plate": "DEMO032",
+      "plateState": "TN",
+      "tintPercent": 25,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V033",
       "customer": "C033",
       "vehicle": "2024 Subaru Outback",
       "color": "Silver",
-      "vin": "DEMO-VIN-0033"
+      "vin": "DEMO-VIN-0033",
+      "plate": "DEMO033",
+      "plateState": "TN",
+      "tintPercent": 35,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V034",
       "customer": "C034",
       "vehicle": "2025 Hyundai IONIQ 5",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0034"
+      "vin": "DEMO-VIN-0034",
+      "plate": "DEMO034",
+      "plateState": "KY",
+      "tintPercent": 50,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V035",
       "customer": "C035",
       "vehicle": "2026 Honda Civic Type R",
       "color": "Blue",
-      "vin": "DEMO-VIN-0035"
+      "vin": "DEMO-VIN-0035",
+      "plate": "DEMO035",
+      "plateState": "GA",
+      "tintPercent": 70,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Honda",
+      "model": "Civic Type R",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V036",
       "customer": "C036",
       "vehicle": "2020 Toyota GR Supra",
       "color": "Red",
-      "vin": "DEMO-VIN-0036"
+      "vin": "DEMO-VIN-0036",
+      "plate": "DEMO036",
+      "plateState": "TN",
+      "tintPercent": 5,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Toyota",
+      "model": "GR Supra",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V037",
       "customer": "C037",
       "vehicle": "2021 BMW X5",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0037"
+      "vin": "DEMO-VIN-0037",
+      "plate": "DEMO037",
+      "plateState": "TN",
+      "tintPercent": 15,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "BMW",
+      "model": "X5",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V038",
       "customer": "C038",
       "vehicle": "2022 Ford Mustang GT",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0038"
+      "vin": "DEMO-VIN-0038",
+      "plate": "DEMO038",
+      "plateState": "TN",
+      "tintPercent": 20,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Ford",
+      "model": "Mustang GT",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V039",
       "customer": "C039",
       "vehicle": "2023 Jeep Wrangler",
       "color": "Silver",
-      "vin": "DEMO-VIN-0039"
+      "vin": "DEMO-VIN-0039",
+      "plate": "DEMO039",
+      "plateState": "KY",
+      "tintPercent": 25,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Jeep",
+      "model": "Wrangler",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V040",
       "customer": "C040",
       "vehicle": "2024 Lucid Air",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0040"
+      "vin": "DEMO-VIN-0040",
+      "plate": "DEMO040",
+      "plateState": "GA",
+      "tintPercent": 35,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Lucid",
+      "model": "Air",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V041",
       "customer": "C041",
       "vehicle": "2025 Porsche 911 Carrera",
       "color": "Blue",
-      "vin": "DEMO-VIN-0041"
+      "vin": "DEMO-VIN-0041",
+      "plate": "DEMO041",
+      "plateState": "TN",
+      "tintPercent": 50,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Porsche",
+      "model": "911 Carrera",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V042",
       "customer": "C042",
       "vehicle": "2026 BMW M3 Competition",
       "color": "Red",
-      "vin": "DEMO-VIN-0042"
+      "vin": "DEMO-VIN-0042",
+      "plate": "DEMO042",
+      "plateState": "TN",
+      "tintPercent": 70,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "BMW",
+      "model": "M3 Competition",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V043",
       "customer": "C043",
       "vehicle": "2020 Chevrolet Corvette Stingray",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0043"
+      "vin": "DEMO-VIN-0043",
+      "plate": "DEMO043",
+      "plateState": "TN",
+      "tintPercent": 5,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Chevrolet",
+      "model": "Corvette Stingray",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V044",
       "customer": "C044",
       "vehicle": "2021 Tesla Model Y",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0044"
+      "vin": "DEMO-VIN-0044",
+      "plate": "DEMO044",
+      "plateState": "KY",
+      "tintPercent": 15,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Tesla",
+      "model": "Model Y",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V045",
       "customer": "C045",
       "vehicle": "2022 Ford F-150 Raptor",
       "color": "Silver",
-      "vin": "DEMO-VIN-0045"
+      "vin": "DEMO-VIN-0045",
+      "plate": "DEMO045",
+      "plateState": "GA",
+      "tintPercent": 20,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Ford",
+      "model": "F-150 Raptor",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V046",
       "customer": "C046",
       "vehicle": "2023 Mercedes-Benz GLE 450",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0046"
+      "vin": "DEMO-VIN-0046",
+      "plate": "DEMO046",
+      "plateState": "TN",
+      "tintPercent": 25,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Mercedes-Benz",
+      "model": "GLE 450",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V047",
       "customer": "C047",
       "vehicle": "2024 Toyota Land Cruiser",
       "color": "Blue",
-      "vin": "DEMO-VIN-0047"
+      "vin": "DEMO-VIN-0047",
+      "plate": "DEMO047",
+      "plateState": "TN",
+      "tintPercent": 35,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Toyota",
+      "model": "Land Cruiser",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V048",
       "customer": "C048",
       "vehicle": "2025 Audi RS 5",
       "color": "Red",
-      "vin": "DEMO-VIN-0048"
+      "vin": "DEMO-VIN-0048",
+      "plate": "DEMO048",
+      "plateState": "TN",
+      "tintPercent": 50,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Audi",
+      "model": "RS 5",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V049",
       "customer": "C049",
       "vehicle": "2026 Lexus RX 350",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0049"
+      "vin": "DEMO-VIN-0049",
+      "plate": "DEMO049",
+      "plateState": "KY",
+      "tintPercent": 70,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Lexus",
+      "model": "RX 350",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V050",
       "customer": "C050",
       "vehicle": "2020 Rivian R1S",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0050"
+      "vin": "DEMO-VIN-0050",
+      "plate": "DEMO050",
+      "plateState": "GA",
+      "tintPercent": 5,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Rivian",
+      "model": "R1S",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V051",
       "customer": "C051",
       "vehicle": "2021 Cadillac Escalade",
       "color": "Silver",
-      "vin": "DEMO-VIN-0051"
+      "vin": "DEMO-VIN-0051",
+      "plate": "DEMO051",
+      "plateState": "TN",
+      "tintPercent": 15,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Cadillac",
+      "model": "Escalade",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V052",
       "customer": "C052",
       "vehicle": "2022 GMC Sierra 1500",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0052"
+      "vin": "DEMO-VIN-0052",
+      "plate": "DEMO052",
+      "plateState": "TN",
+      "tintPercent": 20,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "GMC",
+      "model": "Sierra 1500",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V053",
       "customer": "C053",
       "vehicle": "2023 Subaru Outback",
       "color": "Blue",
-      "vin": "DEMO-VIN-0053"
+      "vin": "DEMO-VIN-0053",
+      "plate": "DEMO053",
+      "plateState": "TN",
+      "tintPercent": 25,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "Subaru",
+      "model": "Outback",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V054",
       "customer": "C054",
       "vehicle": "2024 Hyundai IONIQ 5",
       "color": "Red",
-      "vin": "DEMO-VIN-0054"
+      "vin": "DEMO-VIN-0054",
+      "plate": "DEMO054",
+      "plateState": "KY",
+      "tintPercent": 35,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Hyundai",
+      "model": "IONIQ 5",
+      "year": 2024,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V055",
       "customer": "C055",
       "vehicle": "2025 Honda Civic Type R",
       "color": "Obsidian",
-      "vin": "DEMO-VIN-0055"
+      "vin": "DEMO-VIN-0055",
+      "plate": "DEMO055",
+      "plateState": "GA",
+      "tintPercent": 50,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Honda",
+      "model": "Civic Type R",
+      "year": 2025,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V056",
       "customer": "C056",
       "vehicle": "2026 Toyota GR Supra",
       "color": "Pearl white",
-      "vin": "DEMO-VIN-0056"
+      "vin": "DEMO-VIN-0056",
+      "plate": "DEMO056",
+      "plateState": "TN",
+      "tintPercent": 70,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Toyota",
+      "model": "GR Supra",
+      "year": 2026,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V057",
       "customer": "C057",
       "vehicle": "2020 BMW X5",
       "color": "Silver",
-      "vin": "DEMO-VIN-0057"
+      "vin": "DEMO-VIN-0057",
+      "plate": "DEMO057",
+      "plateState": "TN",
+      "tintPercent": 5,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "Front sides",
+      "make": "BMW",
+      "model": "X5",
+      "year": 2020,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V058",
       "customer": "C058",
       "vehicle": "2021 Ford Mustang GT",
       "color": "Graphite",
-      "vin": "DEMO-VIN-0058"
+      "vin": "DEMO-VIN-0058",
+      "plate": "DEMO058",
+      "plateState": "TN",
+      "tintPercent": 15,
+      "tintFilm": "Carbon",
+      "tintLocation": "Rear sides",
+      "make": "Ford",
+      "model": "Mustang GT",
+      "year": 2021,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V059",
       "customer": "C059",
       "vehicle": "2022 Jeep Wrangler",
       "color": "Blue",
-      "vin": "DEMO-VIN-0059"
+      "vin": "DEMO-VIN-0059",
+      "plate": "DEMO059",
+      "plateState": "KY",
+      "tintPercent": 20,
+      "tintFilm": "Ceramic IR",
+      "tintLocation": "All side windows",
+      "make": "Jeep",
+      "model": "Wrangler",
+      "year": 2022,
+      "notes": "Sample vehicle information; fictional license plate."
     },
     {
       "id": "V060",
       "customer": "C060",
       "vehicle": "2023 Lucid Air",
       "color": "Red",
-      "vin": "DEMO-VIN-0060"
+      "vin": "DEMO-VIN-0060",
+      "plate": "DEMO060",
+      "plateState": "GA",
+      "tintPercent": 25,
+      "tintFilm": "Clear UV",
+      "tintLocation": "Rear glass",
+      "make": "Lucid",
+      "model": "Air",
+      "year": 2023,
+      "notes": "Sample vehicle information; fictional license plate."
     }
   ],
   "jobs": [

@@ -16,3 +16,8 @@ Bible Gateway's documented Verse of the Day JSONP service is requested with vers
 
 ## Production scope (not implemented)
 SoCal-owned local computer backend; transactional local database and Excel workbook synchronization; document directory; authorized email provider and Twilio one-way SMS with consent/opt-out; authentication, permissions, backups, audit logs, actual payments and verified third-party integrations. Do not use this public demo for real client records.
+
+## Universal client search (v0.2)
+Search every scalar field in customer records and every directly linked collection, including vehicles, plates, VINs, tint VLT and film, make/model, prices/quotes, invoices, work orders, documents, notes, messages and customer metadata. Supports partial terms, formatting-insensitive phone/plate/VIN, reversed names, one-edit name typos, exact currency and percentage queries, and Ctrl/Cmd+K. All license plates, VINs, contacts and amounts are synthetic. The demo stores no driver license numbers. Client profiles include linked quotes, invoices and documents. Add/edit vehicles, duplicate contact detection, appointment overlap warning and message templates/segment estimates are simulated.
+
+PHP/local storage is not required for GitHub Pages. See LOCAL-BACKEND.md for security baseline and production design; the static site does not connect to a live PHP server.
