@@ -48,3 +48,5 @@ The downloadable blank master workbook is in `templates/SoCal_Master_Workbook.xl
 
 ## Seasonal pricing and calendar (v0.6)
 Pricing & seasons includes sample recurring annual ranges, fixed-date promotions, date preview and manual overrides. Estimates and new work orders use pricing dates; existing invoices retain saved amounts. Settings has 16 editable message templates plus custom messages. Schedule has mock Google and Outlook synchronization; no real account is connected. See LOCAL-FIRST.md. Workbook template includes new configuration and sync tabs; local frontend automatic workbook writes remain a production task.
+
+The Schedule page includes month, week and day views, date navigation, date-based appointment creation and editing, and explicit Google simulation conflict resolution. Run `node operations.test.cjs` for core checks.
