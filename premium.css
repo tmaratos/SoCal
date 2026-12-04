@@ -267,3 +267,30 @@ footer{padding:16px 26px;font-size:10px;color:var(--muted)}
 @media(max-width:950px){.premium-operations{grid-template-columns:1fr}.operations-main{grid-template-columns:1fr 1fr}.premium-verse blockquote{font-size:20px}.hero-copy{max-width:85%}}
 @media(max-width:760px){.workspace-backdrop{position:absolute;inset:0 -12px auto;height:310px}.workspace-backdrop:before{height:250px;background-position:60% top,60% top,60% top;background-size:100% 100%,100% 100%,auto 100%;opacity:.76}.workspace-hero{min-height:170px;padding:15px 6px 18px}.hero-copy{max-width:100%}.workspace-hero h1{font-size:30px}.workspace-hero .hero-shop{font-size:16px}.workspace-hero .hero-services{max-width:85%;font-size:10px}.premium-top{grid-template-columns:1fr}.premium-top>.dash-card:last-child{grid-column:auto}.premium-verse{min-height:0}.premium-verse blockquote{font-size:21px}.premium-kpis{gap:8px}.premium-kpis .dash-kpi{padding:8px;min-height:80px;gap:7px}.premium-kpis .dash-kpi strong{font-size:21px}.premium-kpis .kpi-icon{width:29px;height:29px}.premium-kpis .dash-kpi .kpi-arrow{display:none}.operations-main{grid-template-columns:1fr}.premium-operations .dash-card,.premium-details .dash-card{padding:12px}}
 @media print{.workspace-backdrop{display:none!important}}
+
+/* Compact theme-aware SMS counter and expandable cost details. */
+.sms-meter{display:grid;gap:7px;margin-top:5px;text-align:left;color:var(--muted);min-width:0}
+.sms-meter-summary{display:flex;align-items:center;flex-wrap:wrap;gap:5px 10px;font-size:11px;line-height:1.5;font-variant-numeric:tabular-nums}
+.sms-meter-summary>span:first-child{margin-right:auto}
+.sms-meter-summary strong{font-size:11px;color:var(--accent);font-weight:750}
+.sms-meter-count{color:var(--ink);font-weight:650}
+.sms-meter-track{height:4px;background:var(--line-soft);border-radius:6px;overflow:hidden}
+.sms-meter-track span{height:100%;display:block;background:var(--accent);border-radius:6px;transition:width .12s}
+.sms-meter-track.multiple span{background:var(--warning-ink)}
+.sms-meter-note{font-size:10px;color:var(--warning-ink);line-height:1.4}
+.sms-meter-note:empty{display:none}
+.sms-meter [hidden]{display:none!important}
+.sms-breakdown{border:1px solid var(--line);border-radius:7px;background:var(--surface-soft);font-size:11px}
+.sms-breakdown summary{padding:8px 10px;cursor:pointer;color:var(--muted);font-weight:650}
+.sms-breakdown summary:hover{color:var(--accent)}
+.sms-breakdown[open] summary{border-bottom:1px solid var(--line);color:var(--ink)}
+.sms-breakdown-body{padding:10px;display:grid;gap:10px;min-width:0}
+.sms-cost-grid{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:5px 8px;align-items:center;font-variant-numeric:tabular-nums}
+.sms-cost-grid strong{text-align:right;color:var(--ink);font-size:11px;font-weight:600}
+.sms-cost-grid .sms-total-label,.sms-cost-grid .sms-total{padding-top:6px;border-top:1px solid var(--line);font-weight:750;color:var(--accent)}
+.sms-limits{overflow-x:auto}.sms-limits table{width:100%;font-size:10px;white-space:normal}
+.sms-limits th,.sms-limits td{padding:5px!important;font-size:10px!important}
+.sms-limits th{text-transform:none;letter-spacing:0}
+.sms-breakdown-body p{font-size:10px;color:var(--muted);line-height:1.5}
+#dashMeter{text-align:left}
+@media(max-width:450px){.sms-meter-summary{font-size:11px;gap:4px 7px}.sms-meter-summary strong{font-size:11px}.sms-breakdown-body{padding:8px}}

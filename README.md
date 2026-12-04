@@ -33,3 +33,6 @@ A dark-first graphite and teal visual system replaces the earlier gold/beige sty
 
 ## Approved automotive design (v0.6)
 The generated photorealistic car crop is committed locally as `hero-approved.webp`; no remote stock image or customer photo. On desktop the backdrop is fixed behind the main dashboard, and the opaque operational cards scroll over it. On mobile it uses a compact in-flow treatment. A collapsible month calendar preserves full date selection while showing the agenda first. KPI cards navigate to their corresponding modules. The two themes retain the same graphite/teal design and the existing functionality; no cross logo, pink accents, or artificial performance trends.
+
+## SMS counter and cost breakdown
+Both message composers display character counts, billable text parts and estimated sending cost, with an expandable fee breakdown and character limits table. Estimate: $0.0083 Twilio base + $0.0042 assumed carrier fee per segment for US local-number SMS. Carrier fees, encoding, toll-free limits, provider settings and taxes may differ. No real messages are sent. See https://www.twilio.com/docs/glossary/what-sms-character-limit and https://www.twilio.com/en-us/sms/pricing/us . Run `node sms.test.cjs` for regression checks.
