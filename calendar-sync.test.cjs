@@ -1,0 +1,15 @@
+"use strict";
+const assert=require("node:assert/strict"),core=require("./calendar-sync.js");
+const db={customers:[{id:"C1",name:"Demo Person"}],jobs:[{id:"J1",customer:"C1",service:"Tint",day:0,time:"09:00",duration:60}]};
+const s=core.reconcile(db,"t0"),event=s.remote.find(e=>e.id==="outlook-local-job:J1");
+assert.ok(event);assert.equal(s.holds.length,2);assert.equal(db.customers.length,1);
+const count=s.remote.length;core.reconcile(db,"t1");assert.equal(s.remote.length,count);assert.equal(s.holds.length,2);
+db.jobs[0].time="10:00";core.reconcile(db,"t2");assert.equal(event.time,"10:00");
+event.day=3;event.time="12:00";core.reconcile(db,"t3");assert.equal(db.jobs[0].day,3);assert.equal(db.jobs[0].time,"12:00");
+db.jobs[0].time="13:00";event.time="14:00";core.reconcile(db,"t4");assert.equal(s.conflicts.length,1);assert.equal(event.time,"14:00");assert.equal(db.jobs[0].time,"13:00");
+assert.ok(core.resolve(db,"job:J1","outlook","t5"));assert.equal(db.jobs[0].time,"14:00");assert.equal(s.conflicts.length,0);
+event.cancelled=true;core.reconcile(db,"t6");assert.equal(db.jobs.length,1);assert.ok(db.jobs[0].calendarCancelled);
+const h=s.holds[0];h.time="11:00";core.reconcile(db,"t7");assert.equal(s.remote.find(e=>e.id===s.links["hold:"+h.id].remoteId).time,"11:00");assert.equal(core.overlapsHold(db,{day:h.day,time:"11:10",duration:30}).length,1);
+db.jobs.push({id:"J2",customer:"C1",service:"PPF",day:4,time:"10:00"});core.reconcile(db,"t8");db.jobs[1].calendarCancelled=true;core.reconcile(db,"t9");assert.ok(s.remote.find(e=>e.id==="outlook-local-job:J2").cancelled);
+s.enabled=false;db.jobs[1].day=5;core.reconcile(db,"t10");assert.equal(s.remote.find(e=>e.id==="outlook-local-job:J2").day,4);
+console.log("Outlook demo two-way sync checks passed.");

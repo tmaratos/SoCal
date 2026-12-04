@@ -24,3 +24,6 @@ PHP/local storage is not required for GitHub Pages. See LOCAL-BACKEND.md for sec
 
 ## Visual refresh (v0.3)
 Dashboard follows the approved concept: charcoal masthead/sidebar, restrained gold, customer and vehicle panels, LSB Scripture, inline outbound SMS/email composer, invoices/documents tabs, interactive month calendar and workflow. Light and dark themes use neutral gray rather than blue and persist locally, defaulting to the OS preference if no choice is saved. The demo status is explicit; no real records or messages are connected.
+
+## Outlook calendar (v0.4)
+The demo includes a working browser-local two-way calendar simulation, duration and date edits, cancellation history, external reserved time, and conflict review. Open Schedule → Outlook. No actual Microsoft connection is present. See OUTLOOK-SYNC.md for the production Microsoft Graph integration and release tests. Run `node calendar-sync.test.cjs` for sync logic tests.
