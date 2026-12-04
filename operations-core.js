@@ -22,6 +22,16 @@ const SoCalOps=(function makeOps(){
  function calendarConfig(db,calendar){const o=calendar.state(db);init(db);if(!db.calendarSyncConfig||!["none","google","outlook"].includes(db.calendarSyncConfig.provider)){const provider=o.enabled!==db.googleDemo.enabled?(o.enabled?"outlook":"google"):"none";db.calendarSyncConfig={provider,available:true,pending:false,lastRun:null};}return db.calendarSyncConfig}
  function setCalendarProvider(db,calendar,provider){if(!["none","google","outlook"].includes(provider))throw Error("Choose a supported calendar provider.");const cfg=calendarConfig(db,calendar);cfg.provider=provider;cfg.pending=provider!=="none";calendar.state(db).enabled=provider==="outlook"&&cfg.available;db.googleDemo.enabled=provider==="google"&&cfg.available;return cfg}
  function runCalendar(db,calendar,stamp){const cfg=calendarConfig(db,calendar),o=calendar.state(db);o.enabled=cfg.provider==="outlook"&&cfg.available;db.googleDemo.enabled=cfg.provider==="google"&&cfg.available;if(cfg.provider==="none"){cfg.pending=false;return cfg}if(!cfg.available){cfg.pending=true;return cfg}if(o.enabled)calendar.reconcile(db,stamp);if(db.googleDemo.enabled)googleSync(db,stamp);cfg.lastRun=stamp;cfg.pending=false;return cfg}
- return {init,price,validRule,matches,ymd,add,diff,dateValid,rebase,stamp,templateList,googleSync,googleResolve,calendarConfig,setCalendarProvider,runCalendar};
+
+ function makeAppointment(db,customer,fields,id){
+  if(!customer?.id||!String(customer.name||"").trim()||!id)throw Error("Customer and appointment identifiers are required.");
+  if(!dateValid(fields.appointmentDate))throw Error("Choose a valid appointment date.");
+  const day=diff(fields.appointmentDate,db.calendarAnchor),duration=Number(fields.duration),service=String(fields.service||"").trim(),tech=String(fields.tech||"").trim();
+  if(!Number.isInteger(day)||Math.abs(day)>365||!Number.isInteger(duration)||duration<15||duration>1440||!/^([01]\d|2[0-3]):[0-5]\d$/.test(fields.time)||!service||service.length>180||!tech)throw Error("Enter a valid appointment date (within one year), time, service, duration and technician.");
+  let pricing;if(fields.priceMode==="Automatic")pricing=price(db,service,fields.pricingDate||fields.appointmentDate);else{const amount=Number(fields.amount);if(!String(fields.amount??"").trim()||!Number.isFinite(amount)||amount<0||!dateValid(fields.pricingDate||fields.appointmentDate))throw Error("Enter a valid manual price and pricing date.");pricing={amount,pricingDate:fields.pricingDate||fields.appointmentDate,priceMode:"Manual",pricingRuleId:"",pricingLabel:"Manual override"}}
+  return {id,customer:customer.id,vehicle:db.vehicles.find(v=>v.customer===customer.id)?.id||"",service,status:"Scheduled",day,time:fields.time,duration,tech,...pricing,appointmentDate:fields.appointmentDate,calendarTitle:(service+" · "+customer.name).slice(0,180)};
+ }
+ function addCustomerWithAppointment(db,customer,appointment){if(db.customers.some(c=>c.id===customer.id))throw Error("Customer already exists.");if(appointment&&(appointment.customer!==customer.id||db.jobs.some(j=>j.id===appointment.id)))throw Error("Invalid or duplicate appointment.");db.customers.push(customer);if(appointment)db.jobs.push(appointment);return {customer,appointment};}
+ return {init,price,validRule,matches,ymd,add,diff,dateValid,rebase,stamp,templateList,googleSync,googleResolve,calendarConfig,setCalendarProvider,runCalendar,makeAppointment,addCustomerWithAppointment};
 })();
 if(typeof module!=="undefined")module.exports=SoCalOps;

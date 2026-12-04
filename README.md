@@ -59,3 +59,6 @@ In Schedule or Settings, choose Local only, Google Calendar, or Outlook. The sel
 
 ## GoDaddy Payments preparation
 Invoice collection now supports simulated terminal, cash, check and external card payments, partial balances, pending/declined/approved outcomes, payment history and print-ready demo receipts. See [GODADDY-PAYMENTS.md](GODADDY-PAYMENTS.md) for local read-only terminal discovery and the live integration release gates. No production payment route is enabled.
+
+## New customer + appointment
+Add customer supports an optional appointment date, time, service, duration, technician and automatic seasonal or manual pricing. A dated submission creates a linked customer and work order in a single demo save, including the existing calendar provider synchronization. Undated submissions create only the customer. Existing customer profiles have a Book appointment shortcut. Local demo workbook persistence uses the existing customer/jobs and calendar snapshot storage; real calendar authorization and production writes remain pending. Run `node customer-booking.test.cjs`.
