@@ -27,3 +27,6 @@ Dashboard follows the approved concept: charcoal masthead/sidebar, restrained go
 
 ## Outlook calendar (v0.4)
 The demo includes a working browser-local two-way calendar simulation, duration and date edits, cancellation history, external reserved time, and conflict review. Open Schedule → Outlook. No actual Microsoft connection is present. See OUTLOOK-SYNC.md for the production Microsoft Graph integration and release tests. Run `node calendar-sync.test.cjs` for sync logic tests.
+
+## Premium visual redesign (v0.5)
+A dark-first graphite and teal visual system replaces the earlier gold/beige styling. Both light and dark themes remain available, and an existing saved preference is respected. The app uses a neutral SoCal wordmark, an original decorative automotive SVG (no customer media), a prominent functional global search, Quick Actions and Quick Customer Lookup, Daily Bible Verse, workflow table, recent messages, and schedule. The existing customer/vehicle workspace, inline SMS/email simulation, invoices/documents, and Outlook demo sync remain available. No cross logo or decorative cross remains.
