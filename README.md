@@ -53,3 +53,6 @@ The Schedule page includes month, week and day views, date navigation, date-base
 
 ## Offline local demo (v0.7)
 The repository includes a loopback-only PHP prototype with a native Windows workbook picker, automatic demo-state XLSX saves, backups and reopening. See [LOCAL-DEMO.md](LOCAL-DEMO.md). Public demo assets are cached after initial successful installation for offline viewing; real external integrations are not connected. The local prototype has not yet been executed on a supported target PC and must never receive real customer data.
+
+## Selectable automatic calendar (v0.8)
+In Schedule or Settings, choose Local only, Google Calendar, or Outlook. The selected mock provider automatically reconciles on saves; switch or simulate an outage/reconnection without changing the other mock calendar. Imported holds remain local. Real provider authorization and the production durable outbox worker are not yet connected. Run `node calendar-provider.test.cjs`.

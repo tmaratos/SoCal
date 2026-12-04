@@ -1,0 +1,15 @@
+"use strict";
+const assert=require("node:assert/strict"),ops=require("./operations-core.js"),calendar=require("./calendar-sync.js");
+const db=ops.init({customers:[{id:"C",name:"Demo"}],jobs:[{id:"J",customer:"C",service:"Tint",day:0,time:"09:00"}]});
+ops.rebase(db,"2026-12-04");
+assert.equal(ops.calendarConfig(db,calendar).provider,"none");
+ops.runCalendar(db,calendar,"a");assert.equal(db.googleDemo.remote.length,0);assert.equal(calendar.state(db).links["job:J"],undefined);
+ops.setCalendarProvider(db,calendar,"google");ops.runCalendar(db,calendar,"b");assert.equal(db.googleDemo.remote.length,1);assert.equal(calendar.state(db).links["job:J"],undefined);
+db.jobs[0].time="10:00";ops.runCalendar(db,calendar,"c");assert.equal(db.googleDemo.remote[0].time,"10:00");
+const cfg=ops.calendarConfig(db,calendar);cfg.available=false;db.jobs[0].time="11:00";ops.runCalendar(db,calendar,"d");assert.equal(db.googleDemo.remote[0].time,"10:00");assert.equal(cfg.pending,true);
+cfg.available=true;ops.runCalendar(db,calendar,"e");assert.equal(db.googleDemo.remote[0].time,"11:00");assert.equal(cfg.pending,false);
+db.googleDemo.remote[0].date="2026-12-06";ops.runCalendar(db,calendar,"f");assert.equal(db.jobs[0].day,2);
+db.googleDemo.remote.push({id:"g-new",title:"Weekend booking",date:"2026-12-07",time:"13:00",duration:60,cancelled:false});ops.runCalendar(db,calendar,"g");assert.equal(calendar.state(db).holds.filter(x=>x.origin==="Google").length,1);ops.runCalendar(db,calendar,"h");assert.equal(calendar.state(db).holds.filter(x=>x.origin==="Google").length,1);
+ops.setCalendarProvider(db,calendar,"outlook");ops.runCalendar(db,calendar,"i");assert.ok(calendar.state(db).links["job:J"]);assert.equal(calendar.state(db).links["hold:google-import-g-new"],undefined);const prev=JSON.stringify(db.googleDemo.remote);db.jobs[0].time="12:00";ops.runCalendar(db,calendar,"j");assert.equal(JSON.stringify(db.googleDemo.remote),prev);assert.equal(calendar.state(db).remote.find(x=>x.id==="outlook-local-job:J").time,"12:00");
+ops.setCalendarProvider(db,calendar,"none");ops.runCalendar(db,calendar,"k");assert.ok(calendar.overlapsHold(db,{day:3,time:"13:15",duration:30}).length);
+console.log("Calendar provider selection, offline recovery and isolation passed.");
