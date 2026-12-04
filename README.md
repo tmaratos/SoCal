@@ -56,3 +56,6 @@ The repository includes a loopback-only PHP prototype with a native Windows work
 
 ## Selectable automatic calendar (v0.8)
 In Schedule or Settings, choose Local only, Google Calendar, or Outlook. The selected mock provider automatically reconciles on saves; switch or simulate an outage/reconnection without changing the other mock calendar. Imported holds remain local. Real provider authorization and the production durable outbox worker are not yet connected. Run `node calendar-provider.test.cjs`.
+
+## GoDaddy Payments preparation
+Invoice collection now supports simulated terminal, cash, check and external card payments, partial balances, pending/declined/approved outcomes, payment history and print-ready demo receipts. See [GODADDY-PAYMENTS.md](GODADDY-PAYMENTS.md) for local read-only terminal discovery and the live integration release gates. No production payment route is enabled.
