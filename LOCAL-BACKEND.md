@@ -35,3 +35,26 @@ php demo-workbook.php verify SoCal-DEMO-YYYYMMDD-HHMMSS-xxxxxxxxxxxx.xlsx
 ```
 
 Do not proceed if Composer audit reports unresolved security advisories. Pin a reviewed composer.lock after installation. This PHP code has not yet been executed on the target runtime; lint, run and verify it before use. Source: https://www.php.net/downloads.php ; https://packagist.org/packages/phpoffice/phpspreadsheet .
+
+## Native Windows storage selection and local workbook connector
+From the downloaded, extracted repository, install a currently patched supported PHP runtime and audited Composer dependencies following the earlier preflight instructions. Then open `local-backend/Setup-SoCalStorage.ps1` in PowerShell on the actual shop PC (run under the intended Windows account). The native dialogs select an existing master workbook or create a private copy of the included blank template, a documents folder, and a separate backup folder. Nothing is written into GitHub. Configuration is stored in `%LOCALAPPDATA%\SoCalCPManagement\storage.json`. Rerun setup to change paths. Do not point it at a OneDrive/Dropbox/network-synced file; use a private local NTFS folder and a separate encrypted backup drive. Do not use a populated workbook in public Pages.
+
+The CLI-only connector implements schema-checked status, record reads and explicitly confirmed upserts. It refuses paths within the repository, validates headers, serializes writes with an advisory lock, writes a temporary workbook, validates it, checks for concurrent changes, makes a hashed backup, and replaces the original only after success. It does not expose HTTP endpoints. It expects exclusive application ownership of writes; close Excel before saving, and do not concurrently edit the file. It creates rate snapshots for new invoice/estimate lines. Calculated cells cannot be overwritten through the connector. Raw reads return null for formula cells instead of presenting stale cached values. Excel recalculates formulas on open.
+
+```powershell
+cd local-backend
+php preflight.php
+composer install --no-dev
+composer audit
+powershell -NoProfile -File .\Setup-SoCalStorage.ps1
+php workbook.php status
+php workbook.php read Customers
+# On a disposable synthetic workbook ONLY, before production:
+'{"id":"TEST-C001","name":"Fictional Local Test","email":"test@example.com","phone":"865-555-0199"}' | php workbook.php upsert Customers --confirm-write
+php workbook.php read Customers
+```
+
+**Release boundary:** the public demo is not connected to this connector; its browser storage stays synthetic. This source-level local prototype is not yet runtime-tested on the shop's patched PHP/Windows setup. Before using real data, implement and test the authenticated same-origin local app adapter (including transactional multi-record saves, referential-integrity checks, calculated totals, document file access, invoice issuance and rate-snapshot locking, and recovery from failures). Never place API secrets or actual shop records in the repo. Windows/Excel file lock behavior, filesystem ACLs, backups and restore must pass real-machine testing. Use current vendor security updates; no PHP endpoint is publicly exposed.
+
+## Shop identity and sales tax
+SoCal Detail, LLC / Ceramic Pro Knoxville, 9758 Parkside Drive, Knoxville, TN 37922, Knox County, phone 865-385-5760. Default ordinary taxable sales: Tennessee 7%, local 2.25%, total 9.25%. Confirm exact situs using https://tnmap.tn.gov/sst/ and classifications/exemptions before production. https://www.socaldetailofknoxvilletn.com/contact-us/ ; https://www.knoxvilletn.gov/477/Property-Taxes .
